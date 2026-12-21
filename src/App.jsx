@@ -128,7 +128,7 @@ export default function App() {
         {isLoading ? (
           <div className="flex flex-col items-center justify-center py-20">
             <Loader size={48} className="text-purple-400 animate-spin mb-4" />
-            <p className="text-gray-600 text-lg">Loading memories...</p>
+            <p className="text-gray-600 text-lg">Loading...</p>
           </div>
         ) : media.length === 0 ? (
           /* Empty State */
